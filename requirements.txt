@@ -1,0 +1,9 @@
+gradio>=4.44.0
+edge-tts
+gdown
+scipy
+soundfile
+librosa
+faiss-cpu
+transformers
+torchcrepe
